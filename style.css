@@ -1,0 +1,57 @@
+/* ---------- COLORS ----------
+   Set once here, use anywhere with var(--name). */
+
+:root {
+    --bg: #000500;
+    --text: #ACADBC;
+    --mauve: #473BF0;
+    --almond: #6665DD;
+}
+   
+
+body {
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    cursor: url('https://img.icons8.com/?size=100&id=14102&format=png&color=000000') 16 16 auto;
+    background-color: var(--bg);
+    background-image: url('red011.jpg');
+    color: var(--text);
+    margin: 20px;
+    text-align: center;
+}
+
+h1 {
+    background-color:white;
+}
+
+ul, ol, table {
+    max-width: 600px;
+    margin: 0 auto 1em auto;
+    text-align: left;
+}
+
+table {
+    background-color: blue;
+    color: green;
+    width: 60%;
+    margin: 0 auto 10px auto;
+}
+
+th, td {
+    background-color: olivedrab;
+    border: 1px solid white;
+}
+
+a {
+    color: yellow;
+}
+
+a:hover {
+    color:green
+}
+
+img {
+    width: 400px;
+    border: 2px solid var(--text);
+    border-radius: 8px;
+    box-shadow: 0 6px 6px 0 rgba(193, 52, 52, 0.5);
+}
